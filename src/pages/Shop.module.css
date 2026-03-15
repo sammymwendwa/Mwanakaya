@@ -1,0 +1,67 @@
+.page {
+  padding: 140px 5vw 6rem;
+  min-height: 80vh;
+}
+
+.header {
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-family: var(--ff-display);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 300;
+  color: var(--brown-800);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  letter-spacing: 0.05em;
+}
+
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 3.5rem;
+  flex-wrap: wrap;
+}
+
+.filter {
+  padding: 0.55rem 1.3rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  color: var(--text-mid);
+  background: transparent;
+  transition: all 0.25s ease;
+}
+
+.filter:hover {
+  border-color: var(--brown-400);
+  color: var(--brown-700);
+}
+
+.filterActive {
+  background: var(--brown-700);
+  border-color: var(--brown-700);
+  color: var(--white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .grid { grid-template-columns: 1fr; gap: 2rem; }
+}

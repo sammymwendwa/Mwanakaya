@@ -1,0 +1,239 @@
+.page {
+  padding: 140px 5vw 8rem;
+  min-height: 80vh;
+}
+
+.header {
+  margin-bottom: 5rem;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 1.2rem;
+}
+
+.title {
+  font-family: var(--ff-display);
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 300;
+  color: var(--brown-800);
+  line-height: 1.05;
+}
+
+.title em {
+  font-style: italic;
+  color: var(--brown-400);
+}
+
+/* Layout */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 8rem;
+  align-items: start;
+}
+
+/* Info */
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.infoIcon {
+  color: var(--brown-400);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.infoLabel {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-light);
+  margin-bottom: 0.4rem;
+}
+
+.info p, .info a {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+.info a {
+  transition: color var(--transition);
+  border-bottom: 1px solid var(--border);
+}
+
+.info a:hover {
+  color: var(--brown-700);
+  border-color: var(--brown-400);
+}
+
+.social {}
+
+.socialLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  transition: color var(--transition);
+}
+
+.socialLink:hover {
+  color: var(--brown-700);
+}
+
+.hours p {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  line-height: 1.8;
+}
+
+/* Form */
+.formWrap {
+  background: var(--brown-50);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 3rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.field::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--brown-400);
+  transition: width 0.35s ease;
+}
+
+.fieldFocused::after {
+  width: 100%;
+}
+
+.label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-light);
+}
+
+.input, .textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  outline: none;
+  padding: 0.75rem 0;
+  font-family: var(--ff-body);
+  font-size: 0.95rem;
+  color: var(--brown-800);
+  resize: none;
+  transition: border-color 0.25s ease;
+}
+
+.input::placeholder, .textarea::placeholder {
+  color: var(--brown-300);
+}
+
+.input:focus, .textarea:focus {
+  border-color: var(--brown-400);
+}
+
+.submitBtn {
+  align-self: flex-start;
+  padding: 1rem 2.5rem;
+  background: var(--brown-700);
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  margin-top: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.submitBtn:hover { background: var(--brown-600); }
+
+/* Thanks */
+.thanks {
+  text-align: center;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.thanksEmoji {
+  font-size: 2.5rem;
+  color: var(--brown-400);
+  line-height: 1;
+}
+
+.thanksTitle {
+  font-family: var(--ff-display);
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--brown-800);
+}
+
+.thanks p {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.8;
+  max-width: 320px;
+}
+
+.resetBtn {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brown-500);
+  border-bottom: 1px solid var(--brown-300);
+  padding-bottom: 2px;
+  transition: color var(--transition);
+}
+
+.resetBtn:hover { color: var(--brown-700); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 4rem; }
+  .formWrap { padding: 2rem; }
+}
